@@ -1,0 +1,12 @@
+# Host-side build and verification commands
+export CROSS_COMPILE=aarch64-linux-gnu-
+make clean
+make
+file hello libmessage.so
+${CROSS_COMPILE}readelf -d hello
+${CROSS_COMPILE}readelf -d libmessage.so
+${CROSS_COMPILE}readelf --dyn-syms hello
+${CROSS_COMPILE}readelf --dyn-syms libmessage.so
+
+# Optional ARM64 target run (skipped - no board used)
+# ./hello
