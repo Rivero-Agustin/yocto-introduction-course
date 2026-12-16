@@ -1,0 +1,108 @@
+
+
+U-Boot 2024.10 (Dec 12 2026 - 01:27:32 +0000)
+
+DRAM:  1 GiB
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash... *** Warning - bad CRC, using default environment
+
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+No USB controllers found
+Net:   eth0: virtio-net#32
+[?25h
+starting USB...
+No USB controllers found
+Hit any key to stop autoboot:  2  1  0 
+Scanning for bootflows in all bootdevs
+Seq  Method       State   Uclass    Part  Name                      Filename
+---  -----------  ------  --------  ----  ------------------------  ----------------
+Scanning global bootmeth 'efi_mgr':
+7[r[999;999H[6n8No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+No EFI system partition
+Failed to persist EFI variables
+No EFI system partition
+Failed to persist EFI variables
+Missing TPMv2 device for EFI_TCG_PROTOCOL
+Missing RNG device for EFI_RNG_PROTOCOL
+  0  efi_mgr      ready   (none)       0  <NULL>                    
+** Booting bootflow '<NULL>' with efi_mgr
+Loading Boot0000 'virtio 0' failed
+EFI boot manager: Cannot load any image
+Boot failed (err=-14)
+Scanning bootdev 'fw-cfg@9020000.bootdev':
+fatal: no kernel available
+No USB controllers found
+scanning bus for devices...
+Scanning bootdev 'virtio-blk#31.bootdev':
+BOOTP broadcast 1
+DHCP client bound to address 10.0.2.15 (3 ms)
+Scanning bootdev 'virtio-net#32.bootdev':
+BOOTP broadcast 1
+DHCP client bound to address 10.0.2.15 (5 ms)
+*** Warning: no boot file name; using '0A00020F.img'
+Using virtio-net#32 device
+TFTP from server 10.0.2.2; our IP address is 10.0.2.15
+Filename '0A00020F.img'.
+Load address: 0x40400000
+Loading: *
+TFTP error: 'Access violation' (2)
+Not retrying...
+No more bootdevs
+---  -----------  ------  --------  ----  ------------------------  ----------------
+(1 bootflow, 1 valid)
+=> version
+U-Boot 2024.10 (Dec 12 2026 - 01:27:32 +0000)
+
+=> bdinfo
+boot_params = 0x0000000000000000
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000040000000
+-> size     = 0x0000000040000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000004000000
+flashoffset = 0x000000000010c830
+baudrate    = 115200 bps
+relocaddr   = 0x000000007f6c5000
+reloc off   = 0x000000007f6c5000
+Build       = 64-bit
+current eth = virtio-net#32
+ethaddr     = 52:54:00:12:34:56
+IP addr     = 10.0.2.15
+fdt_blob    = 0x000000007e584d90
+new_fdt     = 0x000000007e584d90
+fdt_size    = 0x0000000000100000
+lmb_dump_all:
+ memory.cnt = 0x1 / max = 0x10
+ memory[0]	[0x40000000-0x7fffffff], 0x40000000 bytes flags: 0
+ reserved.cnt = 0x1 / max = 0x10
+ reserved[0]	[0x7d554000-0x7fffffff], 0x02aac000 bytes flags: 0
+devicetree  = board
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000007ffe0000
+irq_sp      = 0x000000007e584d80
+sp start    = 0x000000007e584d80
+Early malloc usage: 598 / 2000
+=> virtio scan
+=> ls virtio 0:1
+            overlays/
+   652144   u-boot.bin
+    36792   bcm2711-rpi-4-b.dtb
+  2235008   start4.elf
+     5366   fixup4.dat
+       65   config.txt
+
+5 file(s), 1 dir(s)
+
+=> ls virtio 0:1 overlays
+            ./
+            ../
+     1073   disable-bt.dtbo
+
+1 file(s), 2 dir(s)
+
+=> QEMU: Terminated
