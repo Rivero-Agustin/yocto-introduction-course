@@ -1,0 +1,1 @@
+Linux (none) 6.18.70-v8-Rivero-Agustin+ #1 SMP PREEMPT Tue Dec 22 14:43:43 UTC 2026 aarch64 GNU/Linux

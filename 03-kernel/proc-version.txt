@@ -1,0 +1,1 @@
+Linux version 6.18.70-v8-Rivero-Agustin+ (agustin@DESKTOP-1EUMF6E) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 SMP PREEMPT Tue Dec 22 14:43:43 UTC 2026
