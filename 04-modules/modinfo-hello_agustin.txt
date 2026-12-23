@@ -1,0 +1,9 @@
+filename:       /home/agustin/curso-iomico-embedded-linux/modules-lab/hello_agustin/hello_agustin.ko
+description:    Simple greeting kernel module with name parameter
+author:         Agustin Rivero
+license:        GPL
+srcversion:     1676E3068F03C4938EFD5AB
+depends:        
+name:           hello_agustin
+vermagic:       6.18.70-v8-Rivero-Agustin+ SMP preempt mod_unload modversions aarch64
+parm:           name:Name to greet on module load/unload (charp)
