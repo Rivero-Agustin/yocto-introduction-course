@@ -12,8 +12,8 @@ This repository is your starting point for the course's hands-on work. In here y
 
 1. **Fork** this repository into your own GitHub account.
 2. Work on the assignment in a **separate branch** on your fork.
-3. Put your deliverables in the directory the assignment specifies (for example `02-uboot/`).
-4. **Tag** the commit that holds your deliverables with the assignment's tag (for example `hw02-uboot`),
+3. Put your deliverables in the directory the assignment specifies (for example `04-modules/`).
+4. **Tag** the commit that holds your deliverables with the assignment's tag (for example `hw02-modules`),
    then push both the branch and the tag.
 
 We evaluate your submission from that **tag**, so make sure it points at the commit with your work.
